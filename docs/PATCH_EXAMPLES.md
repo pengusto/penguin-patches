@@ -1,6 +1,6 @@
 # Before & after
 
-See what each patch changes. Choose a patch below or follow **Before / after** from the [README catalogue](../README.md#generated-patch-catalogue). Click any image for its original size.
+Explore available examples of what the patches change. Choose one below or follow **Before / after** from the [README catalogue](../README.md#generated-patch-catalogue). Click any image for its original size.
 
 All images reuse published, unedited evidence with synthetic data. Each pair names its actual baseline: Android APKs, source widgets, or a previous patch implementation. These examples illustrate the visible change; exact APK versions, installation instructions and verification limits stay in the linked guides.
 

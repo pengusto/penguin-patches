@@ -96,9 +96,9 @@ Feeder includes article image zoom [since 2.26.0](https://github.com/spacecowboy
 
 <a id="patch-previews"></a>
 
-## Every patch, before & after
+## Patch examples, before & after
 
-Open any patch below to see its matching before/after pair, right here. Grouped by app, with the capture baseline and evidence beside every pair. [Open the separate gallery →](docs/PATCH_EXAMPLES.md)
+Open an example below to see a matching before/after pair, grouped by app with its capture baseline and evidence. [Open the separate gallery →](docs/PATCH_EXAMPLES.md)
 
 <!-- PATCHES_PREVIEWS_START -->
 <a id="previews-ml-docilealligator-infinityforreddit-plus"></a>
