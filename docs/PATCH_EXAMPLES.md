@@ -21,9 +21,9 @@ All images reuse published, unedited evidence with synthetic data. Each pair nam
 | Infinity+ 8.3.4 | [Configure custom OAuth for Infinity+](#configure-custom-oauth-for-infinity) |
 | Fossify Calendar 1.12.0 | [Readable Calendar descriptions](#readable-calendar-descriptions) |
 | Fossify Calendar 1.12.0 | [Separate all-day reminder defaults](#separate-all-day-reminder-defaults) |
-| Fossify Messages 1.10.1 | [Dismiss notifications when marking conversations read](#dismiss-notifications-when-marking-conversations-read) |
-| Fossify Messages 1.10.1 | [Keep background conversations unread](#keep-background-conversations-unread) |
-| Fossify Messages 1.10.1 | [Avoid notifications for visible conversations](#avoid-notifications-for-visible-conversations) |
+| Fossify Messages 1.10.1–1.10.3 | [Dismiss notifications when marking conversations read](#dismiss-notifications-when-marking-conversations-read) |
+| Fossify Messages 1.10.1–1.10.3 | [Keep background conversations unread](#keep-background-conversations-unread) |
+| Fossify Messages 1.10.1–1.10.3 | [Avoid notifications for visible conversations](#avoid-notifications-for-visible-conversations) |
 | Fossify File Manager 1.6.2 | [Keep favorites consistent after folder rename or removal](#keep-favorites-consistent-after-folder-rename-or-removal) |
 | Fossify Contacts 1.6.0 | [Show emails and notes from merged contacts](#show-emails-and-notes-from-merged-contacts) |
 | Fossify Music Player 1.8.4 | [Prefer each track's embedded cover](#prefer-each-track-s-embedded-cover) |
@@ -357,7 +357,7 @@ Give new all-day events their own reminder defaults while keeping timed-event de
 
 ## Dismiss notifications when marking conversations read
 
-**Fossify Messages 1.10.1** · [Setup & patch details](MESSAGES.md)
+**Fossify Messages 1.10.1, 1.10.2 and 1.10.3** · [Setup & patch details](MESSAGES.md)
 
 Remove a conversation notification after marking that conversation read from the app list.
 
@@ -374,7 +374,7 @@ Remove a conversation notification after marking that conversation read from the
 
 ## Keep background conversations unread
 
-**Fossify Messages 1.10.1** · [Setup & patch details](MESSAGES.md)
+**Fossify Messages 1.10.1, 1.10.2 and 1.10.3** · [Setup & patch details](MESSAGES.md)
 
 Keep an incoming message unread when its conversation is open in a background Activity.
 
@@ -391,7 +391,7 @@ Keep an incoming message unread when its conversation is open in a background Ac
 
 ## Avoid notifications for visible conversations
 
-**Fossify Messages 1.10.1** · [Setup & patch details](MESSAGES.md)
+**Fossify Messages 1.10.1, 1.10.2 and 1.10.3** · [Setup & patch details](MESSAGES.md)
 
 Avoid leaving a notification for a message already received in the currently visible conversation.
 
