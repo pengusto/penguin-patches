@@ -29,7 +29,7 @@ In Morphe Manager, copy a source URL and add it as a **remote JSON source**:
 The [original combined source](https://morphe.software/add-source?github=pengusto/penguin-patches) also switches to the compact Finamp patch. Existing installations and signing keys are unaffected. After the source update, Morphe can immediately start patching Finamp with all available fixes selected; enable Expert mode to review the selection first. Choose either Finamp Complete or individual patches for a patching run, not both. [Setup and migration details →](docs/SETUP.md#add-the-source-and-patch)
 
 <!-- PATCHES_SUMMARY_START -->
-**16 patches · 13 apps · [v1.9.4](https://github.com/pengusto/penguin-patches/releases/tag/v1.9.4)**
+**16 patches · 13 apps · [v1.9.5](https://github.com/pengusto/penguin-patches/releases/tag/v1.9.5)**
 <!-- PATCHES_SUMMARY_END -->
 
 [Before & after](#patch-previews) · [Supported apps](#generated-patch-catalogue) · [Setup & signing](#patch-an-app) · [Latest release](https://github.com/pengusto/penguin-patches/releases/latest)
@@ -714,7 +714,7 @@ full locally built bundle. See the evidence for the scope of that test.
 <details>
 <summary><strong>All 13 apps and supported versions</strong></summary>
 
-> **[v1.9.4](https://github.com/pengusto/penguin-patches/releases/tag/v1.9.4)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;16 patches total
+> **[v1.9.5](https://github.com/pengusto/penguin-patches/releases/tag/v1.9.5)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;16 patches total
 <details>
 <summary><img src="https://raw.githubusercontent.com/Docile-Alligator/Infinity-For-Reddit/cc2845af8c4bb9375ee56b93944c5a0fa3ad70e0/fastlane/metadata/android/en-US/images/icon.png" alt="Infinity+ app icon" width="24" height="24"> Infinity+&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
@@ -797,8 +797,8 @@ full locally built bundle. See the evidence for the scope of that test.
 
 **🎯 Supported versions:**
 
-| 1.10.1 |
-| :---: |
+| 1.10.1 | 1.10.2 | 1.10.3 |
+| :---: | :---: | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|

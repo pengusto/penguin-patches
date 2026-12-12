@@ -1,3 +1,9 @@
+## [1.9.5](https://github.com/pengusto/penguin-patches/compare/v1.9.4...v1.9.5) (2026-12-12)
+
+### 🚀 Updated App Support
+
+* **messages:** support Fossify Messages 1.10.2 and 1.10.3 ([#89](https://github.com/pengusto/penguin-patches/issues/89)) ([f8e35da](https://github.com/pengusto/penguin-patches/commit/f8e35da63020ca2c01560fe2c3e62f5e3bbee551))
+
 ## [1.9.4](https://github.com/pengusto/penguin-patches/compare/v1.9.3...v1.9.4) (2026-12-12)
 
 ### 🐛 Bug Fixes

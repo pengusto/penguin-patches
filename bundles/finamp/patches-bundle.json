@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-12T06:14:20",
-  "description": "Finamp: all available fixes in one compact patch.\n\n## [1.9.4](https://github.com/pengusto/penguin-patches/compare/v1.9.3...v1.9.4) (2026-12-12)\n\n### 🐛 Bug Fixes\n\n* **feeder:** retire image zoom backport after upstream release ([030d2da](https://github.com/pengusto/penguin-patches/commit/030d2da6fc50cd67293a4096228a79d32e06e4da))\n* **readme:** drop retired Feeder patch from translations ([#87](https://github.com/pengusto/penguin-patches/issues/87)) ([2e70a76](https://github.com/pengusto/penguin-patches/commit/2e70a76e47277d1e67c8e60874a71cf554c4fbab))",
-  "download_url": "https://github.com/pengusto/penguin-patches/releases/download/v1.9.4/patches-finamp-1.9.4.mpp",
+  "created_at": "2026-12-12T06:52:39",
+  "description": "Finamp: all available fixes in one compact patch.\n\n## [1.9.5](https://github.com/pengusto/penguin-patches/compare/v1.9.4...v1.9.5) (2026-12-12)\n\n### 🚀 Updated App Support\n\n* **messages:** support Fossify Messages 1.10.2 and 1.10.3 ([#89](https://github.com/pengusto/penguin-patches/issues/89)) ([f8e35da](https://github.com/pengusto/penguin-patches/commit/f8e35da63020ca2c01560fe2c3e62f5e3bbee551))",
+  "download_url": "https://github.com/pengusto/penguin-patches/releases/download/v1.9.5/patches-finamp-1.9.5.mpp",
   "signature_download_url": "",
-  "version": "1.9.4"
+  "version": "1.9.5"
 }
