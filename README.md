@@ -292,7 +292,7 @@ Keep nested favorites pointing to the right folder after a parent-folder rename.
 <summary><strong>Avoid notifications for visible conversations</strong> · Before / after</summary>
 <br>
 
-**Fossify Messages 1.10.1** · [Setup & patch details](docs/MESSAGES.md)
+**Fossify Messages 1.10.1, 1.10.2 and 1.10.3** · [Setup & patch details](docs/MESSAGES.md)
 
 Avoid leaving a notification for a message already received in the currently visible conversation.
 
@@ -313,7 +313,7 @@ Avoid leaving a notification for a message already received in the currently vis
 <summary><strong>Dismiss notifications when marking conversations read</strong> · Before / after</summary>
 <br>
 
-**Fossify Messages 1.10.1** · [Setup & patch details](docs/MESSAGES.md)
+**Fossify Messages 1.10.1, 1.10.2 and 1.10.3** · [Setup & patch details](docs/MESSAGES.md)
 
 Remove a conversation notification after marking that conversation read from the app list.
 
@@ -334,7 +334,7 @@ Remove a conversation notification after marking that conversation read from the
 <summary><strong>Keep background conversations unread</strong> · Before / after</summary>
 <br>
 
-**Fossify Messages 1.10.1** · [Setup & patch details](docs/MESSAGES.md)
+**Fossify Messages 1.10.1, 1.10.2 and 1.10.3** · [Setup & patch details](docs/MESSAGES.md)
 
 Keep an incoming message unread when its conversation is open in a background Activity.
 
