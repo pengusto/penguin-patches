@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-11-10T20:29:15",
-  "description": "Infinity+ and all supported apps except Finamp.\n\n## [1.9.3](https://github.com/pengusto/penguin-patches/compare/v1.9.2...v1.9.3) (2026-11-10)\n\n### 🐛 Bug Fixes\n\n* avoid redundant bot PR preflight ([494d323](https://github.com/pengusto/penguin-patches/commit/494d323a54e80a97c2563d63f7fb10523ed24bb7))\n* **calendar:** support readable descriptions on 1.12.2 ([#80](https://github.com/pengusto/penguin-patches/issues/80)) ([556cf1e](https://github.com/pengusto/penguin-patches/commit/556cf1e8b97cef7b82db40f1d77a084688a6a93c))\n* simplify Finamp patch maintenance ([597fc81](https://github.com/pengusto/penguin-patches/commit/597fc814c5ca22bf2355dcaa52179145eb6424f0))",
-  "download_url": "https://github.com/pengusto/penguin-patches/releases/download/v1.9.3/patches-standard-1.9.3.mpp",
+  "created_at": "2026-12-12T06:14:20",
+  "description": "Infinity+ and all supported apps except Finamp.\n\n## [1.9.4](https://github.com/pengusto/penguin-patches/compare/v1.9.3...v1.9.4) (2026-12-12)\n\n### 🐛 Bug Fixes\n\n* **feeder:** retire image zoom backport after upstream release ([030d2da](https://github.com/pengusto/penguin-patches/commit/030d2da6fc50cd67293a4096228a79d32e06e4da))\n* **readme:** drop retired Feeder patch from translations ([#87](https://github.com/pengusto/penguin-patches/issues/87)) ([2e70a76](https://github.com/pengusto/penguin-patches/commit/2e70a76e47277d1e67c8e60874a71cf554c4fbab))",
+  "download_url": "https://github.com/pengusto/penguin-patches/releases/download/v1.9.4/patches-standard-1.9.4.mpp",
   "signature_download_url": "",
-  "version": "1.9.3"
+  "version": "1.9.4"
 }

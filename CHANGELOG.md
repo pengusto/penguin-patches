@@ -1,3 +1,10 @@
+## [1.9.4](https://github.com/pengusto/penguin-patches/compare/v1.9.3...v1.9.4) (2026-12-12)
+
+### 🐛 Bug Fixes
+
+* **feeder:** retire image zoom backport after upstream release ([030d2da](https://github.com/pengusto/penguin-patches/commit/030d2da6fc50cd67293a4096228a79d32e06e4da))
+* **readme:** drop retired Feeder patch from translations ([#87](https://github.com/pengusto/penguin-patches/issues/87)) ([2e70a76](https://github.com/pengusto/penguin-patches/commit/2e70a76e47277d1e67c8e60874a71cf554c4fbab))
+
 ## [1.9.3](https://github.com/pengusto/penguin-patches/compare/v1.9.2...v1.9.3) (2026-11-10)
 
 ### 🐛 Bug Fixes
