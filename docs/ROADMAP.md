@@ -60,7 +60,7 @@ patch links and an optional [combined three-fix preview](https://github.com/peng
 The combined source passes **78 tests** and its ARM64 debug APK updates the
 previous fixture preview and starts to the welcome screen on Android 15. All
 seven PNGs reproduce byte for byte in isolated clones; the
-[public harness and provenance](https://github.com/pengusto/finamp/tree/7e168434482e4e1e7b77a0c37337edb28291e2f8/contribution-evidence/2026-10-28)
+[public harness and provenance](../tests/finamp/evidence/2026-10-28-upstream-prs/README.md)
 identify synthetic fixture data and exact revisions. At the 2026-10-28 evidence
 capture, upstream Actions required maintainer approval (`action_required`);
 local checks do not establish CI success or live Jellyfin/device acceptance.
