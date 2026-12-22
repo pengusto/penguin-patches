@@ -560,9 +560,9 @@ Typing a valid custom home-section title updates validation and enables Save imm
 | Before | After |
 | :---: | :---: |
 | **Playlists entered; error remains and Save is disabled** | **Playlists entered; error clears and Save is enabled** |
-| <img src="https://raw.githubusercontent.com/pengusto/finamp/7e168434482e4e1e7b77a0c37337edb28291e2f8/contribution-evidence/2026-10-28/title-validation-before.png" width="300" alt="Before: Playlists entered; error remains and Save is disabled"> | <img src="https://raw.githubusercontent.com/pengusto/finamp/7e168434482e4e1e7b77a0c37337edb28291e2f8/contribution-evidence/2026-10-28/title-validation-after.png" width="300" alt="After: Playlists entered; error clears and Save is enabled"> |
+| <img src="tests/finamp/evidence/2026-10-28-upstream-prs/title-validation-before.png" width="300" alt="Before: Playlists entered; error remains and Save is disabled"> | <img src="tests/finamp/evidence/2026-10-28-upstream-prs/title-validation-after.png" width="300" alt="After: Playlists entered; error clears and Save is enabled"> |
 
-[Capture provenance & checks](https://github.com/pengusto/finamp/tree/7e168434482e4e1e7b77a0c37337edb28291e2f8/contribution-evidence/2026-10-28) · [Back to patch index](#patch-previews)
+[Capture provenance & checks](tests/finamp/evidence/2026-10-28-upstream-prs/README.md) · [Back to patch index](#patch-previews)
 
 </details>
 

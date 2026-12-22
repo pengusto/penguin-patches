@@ -191,7 +191,7 @@ by PR #1831. Existing issues received focused evidence updates:
 and [#1732](https://github.com/finamp-app/finamp/issues/1732#issuecomment-6475197764).
 All three PR descriptions include before/after images and fallback testing links.
 
-[Public widget evidence and reproduction](https://github.com/pengusto/finamp/tree/7e168434482e4e1e7b77a0c37337edb28291e2f8/contribution-evidence/2026-10-28)
+[Public widget evidence and reproduction](../tests/finamp/evidence/2026-10-28-upstream-prs/README.md)
 uses unchanged upstream `b72ba46` and combined source
 [`ec10998`](https://github.com/pengusto/finamp/tree/ec109989ace6143377567a1ec71664ec6863dcc3).
 The actual Finamp chips, selector, editor and artist page render synthetic data;
